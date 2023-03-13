@@ -9,7 +9,7 @@
 
 ## Spots
 
-* Users are able to create, view, edit, and delete their own spots
+* Users are able to create, view, edit, and delete their own listings
 
 ## Reviews
 
